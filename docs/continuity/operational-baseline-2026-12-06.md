@@ -116,7 +116,7 @@ Antes de publicar se debe ejecutar `npm run build` y comprobar las rutas `/`, `/
 
 ## Trazabilidad del rediseño
 
-El [cierre de sesión del 2 de septiembre de 2026](docs/sesiones/2026-09-02.md) registra los cambios de diseño, las verificaciones y los pendientes para continuar en la rama `codex/redesign-integral-ceniza-2026-09-01`.
+El [cierre de sesión del 2 de septiembre de 2026](../../docs/sesiones/2026-09-02.md) registra los cambios de diseño, las verificaciones y los pendientes para continuar en la rama `codex/redesign-integral-ceniza-2026-09-01`.
 
 ## Estado actual
 
